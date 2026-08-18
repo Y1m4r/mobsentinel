@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(adb:*)",
+      "Bash(apktool:*)",
+      "Bash(jadx:*)",
+      "Bash(apkleaks:*)",
+      "Bash(nuclei:*)",
+      "Bash(sqlite3:*)",
+      "Bash(aapt:*)",
+      "Bash(apksigner:*)",
+      "Bash(drozer:*)",
+      "Bash(sort:*)",
+      "Bash(uniq:*)",
+      "Bash(mkdir:*)"
+    ]
+  }
+}

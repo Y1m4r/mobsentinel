@@ -1,0 +1,15 @@
+mobsentinel
+Copyright 2026 mobsentinel authors
+
+Este producto es código propio, licenciado bajo Apache License 2.0 (ver LICENSE).
+
+Dependencias externas (NO incluidas en este repositorio; se instalan por separado):
+  - frida-mcp — https://github.com/cbxss/frida-mcp.git (ver README para instalación).
+
+Herramientas de terceros que el framework invoca pero NO distribuye
+(deben instalarse por separado, con sus propias licencias):
+  apktool, jadx, dex2jar, apkleaks, frida/frida-tools, objection, MobSF,
+  drozer, nuclei, Burp Suite, adb, sqlite3.
+
+Si en el futuro se incorpora código de terceros al repositorio, debe listarse
+aquí con su origen, autor y licencia, conservando sus avisos de atribución.

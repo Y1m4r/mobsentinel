@@ -1,0 +1,46 @@
+# --- Engagements: TODA la data por-target queda fuera del repo ---
+targets/*
+!targets/.gitkeep
+
+# --- Binarios de apps y servidores ---
+*.apk
+*.ipa
+*.aab
+frida-server*
+
+# --- Bases de datos / estado de engagement ---
+*.db
+*.db.lock
+*.sqlite
+*.sqlite3
+
+# --- Evidencia / capturas / reportes ---
+*.burp
+*.pdf
+*.pcap
+*.pcapng
+*.har
+
+# --- Claves / material sensible (aunque estén fuera de targets/) ---
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+*.der
+*.pem
+*.key
+
+# --- Logs / pids ---
+*.log
+*.pid
+
+# --- Config local / secretos ---
+.env
+.mcp.local.json
+.claude/settings.local.json
+
+# --- Ruido de build / SO ---
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store

@@ -1,0 +1,101 @@
+{
+  "phase-1-recon": [
+    "MR-01", "MR-02", "MR-03", "MR-04", "MR-05",
+    "PLAT-01", "PLAT-02", "PLAT-04"
+  ],
+  "phase-2-static": [
+    "PLAT-01", "PLAT-02", "PLAT-03", "PLAT-04", "PLAT-05", "PLAT-06", "PLAT-07",
+    "SC-01", "SC-02", "SC-03",
+    "STOR-01", "STOR-02", "STOR-03", "STOR-04", "STOR-05",
+    "CRYPTO-01", "CRYPTO-02", "CRYPTO-03", "CRYPTO-04", "CRYPTO-05",
+    "COMP-01", "COMP-03", "COMP-04", "COMP-05", "COMP-06", "COMP-07", "COMP-08",
+    "WEBV-01", "WEBV-02", "WEBV-03", "WEBV-04", "WEBV-05",
+    "RES-01", "RES-07", "RES-08",
+    "AND-01", "AND-02", "AND-04", "AND-05", "AND-06",
+    "IOS-01", "IOS-04", "IOS-06"
+  ],
+  "phase-3-dynamic": [
+    "AUTH-01", "AUTH-05",
+    "SESS-01", "SESS-02", "SESS-04",
+    "STOR-01", "STOR-02", "STOR-03", "STOR-04", "STOR-05", "STOR-06", "STOR-07", "STOR-08", "STOR-09", "STOR-10", "STOR-11",
+    "CRYPTO-01",
+    "COMP-01", "COMP-02", "COMP-03", "COMP-04", "COMP-05",
+    "WEBV-01", "WEBV-02", "WEBV-03",
+    "RES-02", "RES-03", "RES-04", "RES-05", "RES-06", "RES-09",
+    "PRIV-01", "PRIV-02", "PRIV-03",
+    "LOGIC-01", "LOGIC-02", "LOGIC-05",
+    "AND-02", "AND-03",
+    "IOS-02", "IOS-05"
+  ],
+  "phase-4-network": [
+    "SC-01", "SC-04",
+    "AUTHZ-01", "AUTHZ-02",
+    "NET-01", "NET-02", "NET-03", "NET-04", "NET-05", "NET-06",
+    "API-01", "API-02", "API-03", "API-04", "API-05", "API-06", "API-07", "API-08", "API-09",
+    "PRIV-04", "PRIV-05",
+    "IOS-03", "IOS-04"
+  ],
+  "phase-5-recon-fusion": [],
+  "phase-6-attack-plan": [],
+  "phase-7-input-backend": [
+    "NET-01",
+    "API-01", "API-02", "API-03", "API-04", "API-05", "API-06", "API-07", "API-08", "API-09",
+    "AI-01", "AI-02", "AI-03", "AI-04"
+  ],
+  "phase-8-auth": [
+    "AUTH-01", "AUTH-02", "AUTH-03", "AUTH-04", "AUTH-05", "AUTH-06", "AUTH-07",
+    "SESS-01", "SESS-02", "SESS-03", "SESS-04", "SESS-05",
+    "AUTHZ-01", "AUTHZ-02", "AUTHZ-03", "AUTHZ-04"
+  ],
+  "phase-9-business-logic": [
+    "COMP-02", "COMP-03", "COMP-06", "COMP-07", "COMP-08",
+    "LOGIC-01", "LOGIC-02", "LOGIC-03", "LOGIC-04", "LOGIC-05", "LOGIC-06",
+    "PRIV-01", "PRIV-02", "PRIV-03", "PRIV-04",
+    "AI-01", "AI-02", "AI-03", "AI-04"
+  ],
+  "phase-10-verify": "ALL",
+  "_metadata": {
+    "total_items": 112,
+    "version": "1.0.0",
+    "last_updated": "2026-04-15",
+    "note": "Phase 10 uses ALL for full gap analysis. AI-* items are CONDITIONAL (only if AI/LLM features detected). IOS-* items are CONDITIONAL (only if iOS target). Phase 5 (recon fusion) and Phase 6 (context/attack plan) have no checklist items — they are gates.",
+    "conditional_categories": {
+      "AI": "Solo testear si la app implementa features de AI, LLM o chatbot",
+      "IOS": "Solo testear si el scope incluye la app iOS",
+      "AND": "Solo testear si el scope incluye la app Android (la mayoría de engagements)"
+    },
+    "item_counts_by_category": {
+      "MR": 5,
+      "SC": 4,
+      "PLAT": 7,
+      "AUTH": 7,
+      "SESS": 5,
+      "AUTHZ": 4,
+      "NET": 6,
+      "API": 9,
+      "STOR": 11,
+      "CRYPTO": 5,
+      "COMP": 8,
+      "WEBV": 5,
+      "RES": 9,
+      "PRIV": 5,
+      "LOGIC": 6,
+      "AI": 4,
+      "AND": 6,
+      "IOS": 6,
+      "total": 112
+    },
+    "owasp_mobile_top10_2024": {
+      "M1": "Improper Credential Usage",
+      "M2": "Inadequate Supply Chain Security",
+      "M3": "Insecure Authentication/Authorization",
+      "M4": "Insufficient Input/Output Validation",
+      "M5": "Insecure Communication",
+      "M6": "Inadequate Privacy Controls",
+      "M7": "Insufficient Binary Protections",
+      "M8": "Security Misconfiguration",
+      "M9": "Insecure Data Storage",
+      "M10": "Insufficient Cryptography"
+    }
+  }
+}

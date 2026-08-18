@@ -1,0 +1,24 @@
+# Config de gitleaks para el gate de publicación de mobsentinel.
+#
+# Extiende el ruleset por defecto y allowlistea VALORES DE EJEMPLO de la
+# documentación/metodología (JWTs de muestra, placeholders, claves dummy de
+# detección) que NO son secretos reales. Cada entrada fue verificada a mano.
+#
+# ⚠️ NUNCA agregues acá un secreto real para "silenciar" el gate. Si gitleaks
+#    marca algo nuevo, verificá el contexto antes de tocar este archivo.
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Ejemplos de documentación / detección — no secretos reales"
+regexTarget = "secret"
+regexes = [
+  # Header JWT HS256 de ejemplo ({"alg":"HS256",...}) — es un valor público, no secreto.
+  # Aparece en ejemplos de findings: SKILL.md, checklists/owasp_mastg_full.md
+  '''eyJhbGciOiJIUzI1Ni''',
+  # base64 de "this is a refresh token" — placeholder de ejemplo en SKILL.md
+  '''dGhpcyBpcyBhIHJlZnJlc2ggdG9rZW''',
+  # Clave hex secuencial dummy usada por la DETECCIÓN de weak-keys en crypto_auditor.py
+  '''0123456789abcdef0123456789abcdef''',
+]

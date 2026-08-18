@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "frida-mcp": {
+      "command": "${FRIDA_MCP_BIN:-frida-mcp}",
+      "description": "Frida MCP server for Android-first runtime instrumentation and iOS-capable session management. Install externally: https://github.com/cbxss/frida-mcp.git (ver README)."
+    }
+  }
+}

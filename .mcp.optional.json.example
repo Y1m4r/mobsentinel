@@ -1,0 +1,21 @@
+{
+  "_comment": "MCPs OPCIONALES (servicios locales). NO se autodescubre. Para usarlos: copiá las entradas que necesites a tu .mcp.json (o .mcp.local.json), exportá las variables del .env, y/o arrancá Claude con `claude --mcp-config <este-archivo>`. Requieren binarios/servicios locales que no vienen en PATH por defecto.",
+  "mcpServers": {
+    "burp": {
+      "command": "${JAVA_BIN:-java}",
+      "args": ["-jar", "${MCP_PROXY_JAR}", "--sse-url", "http://127.0.0.1:9876"],
+      "description": "Burp Suite MCP Proxy. Requiere MCP_PROXY_JAR (ruta al mcp-proxy.jar) y Burp escuchando en 127.0.0.1:9876."
+    },
+    "hexstrike-ai": {
+      "command": "python3",
+      "args": ["${HEXSTRIKE_MCP:-/opt/hexstrike-ai/hexstrike_mcp.py}", "--server", "http://localhost:8888"],
+      "description": "HexStrike AI. Requiere el server de HexStrike corriendo en localhost:8888.",
+      "timeout": 300
+    },
+    "mobile-mcp": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mobile-mcp", "--android"],
+      "description": "Mobile MCP para control de dispositivo/UI (Android)."
+    }
+  }
+}
